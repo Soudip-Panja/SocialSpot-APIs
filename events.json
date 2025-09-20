@@ -1,0 +1,206 @@
+[
+  {
+    "eventName": "Lens Masters 2025",
+    "eventMode": ["Offline"],
+    "eventPosterUrl": "https://img.freepik.com/premium-photo/man-photographing-forest_1048944-8949167.jpg?ga=GA1.1.2017662291.1745495716&w=740",
+    "startDate": "Fri 25-Apr-2025",
+    "endDate": "Fri 25-Apr-2025",
+    "hostName": "Frame Focus Studios",
+    "details": "Join the biggest photography event of the year, where you'll explore the art of capturing perfect moments. Learn about lens types, when to use which lens, and gain hands-on experience through live photography sessions, expert-led workshops, and demonstrations. Perfect for enthusiasts wanting to elevate their skills and technical knowledge.",
+    "dressCode": "Casual",
+    "ageLimit": "16 or above.",
+    "eventTags": "Photography, Workshop, Exhibition",
+    "startTime": "10:00 AM",
+    "endTime": "06:00 PM",
+    "address": {
+      "place": "Kolkata Photography Club Hall",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "zipCode": 700001
+    },
+    "ticketPrice": 500,
+    "speaker": [
+      {
+        "speakerName": "Ananya Roy",
+        "speakerDesignation": "Wildlife Photographer",
+        "speakerImage": "https://images.pexels.com/photos/1102341/pexels-photo-1102341.jpeg"
+      },
+      {
+        "speakerName": "Rajeev Sharma",
+        "speakerDesignation": "Photojournalist, Times Now",
+        "speakerImage": "https://img.freepik.com/premium-photo/portrait-middle-aged-man-with-microphone-hand-wearing-blue-jacket-smiling-isolated-pink_136403-364.jpg?ga=GA1.1.2017662291.1745495716&semt=ais_hybrid&w=740"
+      }
+    ]
+  },
+  {
+    "eventName": "Data Algorithms Seminar",
+    "eventMode": ["Online"],
+    "eventPosterUrl": "https://img.freepik.com/free-photo/programming-background-with-person-working-with-codes-computer_23-2150010130.jpg?ga=GA1.1.2017662291.1745495716&semt=ais_hybrid&w=740",
+    "startDate": "Mon 12-May-2025",
+    "endDate": "Mon 12-May-2025",
+    "hostName": "CodeLab India",
+    "details": "A seminar focused on deep diving into modern data structures and algorithms used in real-world software systems. Topics include graph algorithms, dynamic programming, greedy algorithms, and system design principles.",
+    "dressCode": "Formal",
+    "ageLimit": "18+",
+    "eventTags": "Data Structures, Algorithms, Tech Seminar",
+    "startTime": "03:00 PM",
+    "endTime": "07:00 PM",
+    "address": {
+      "place": "Zoom Online Room"
+    },
+    "ticketPrice": 300,
+    "speaker": [
+      {
+        "speakerName": "Dr. Anil Mathur",
+        "speakerDesignation": "Professor, IIT Bombay",
+        "speakerImage": "https://img.freepik.com/premium-photo/portrait-middle-aged-man-with-microphone-hand-wearing-blue-jacket-smiling-isolated-pink_136403-364.jpg?ga=GA1.1.2017662291.1745495716&semt=ais_hybrid&w=740"
+      },
+      {
+        "speakerName": "Dr. Priya Sharma",
+        "speakerDesignation": "Professor, IIT Delhi",
+        "speakerImage": "https://img.freepik.com/premium-photo/beautiful-european-woman-portrait-worth-office_151013-5433.jpg?ga=GA1.1.2017662291.1745495716&semt=ais_hybrid&w=740"
+      }
+
+    ]
+  },
+  {
+    "eventName": "Design Workshop",
+    "eventMode": ["Online"],
+    "eventPosterUrl": "https://img.freepik.com/free-photo/fashion-designer-stylish-showroom-concept_53876-13937.jpg?t=st=1746350067~exp=1746353667~hmac=16b61634c3247ea627c1ae3be563af22834e3448479b9d6f7f0ed3764e6b71a4&w=2000",
+    "startDate": "Sat 17-May-2025",
+    "endDate": "Sat 17-May-2025",
+    "hostName": "Pixel Creators",
+    "details": "This workshop explores creative design thinking, fundamentals of UI/UX, and practical design tasks for beginners. Ideal for aspiring designers looking to build a portfolio.",
+    "dressCode": "Smart Casual",
+    "ageLimit": "16+",
+    "eventTags": "Design, UI/UX, Workshop",
+    "startTime": "11:00 AM",
+    "endTime": "04:00 PM",
+    "address": {
+      "place": "Design Hub Arena",
+      "city": "Bangalore",
+      "state": "Karnataka",
+      "zipCode": 560001
+    },
+    "ticketPrice": 400,
+    "speaker": [
+      {
+        "speakerName": "Meera Sinha",
+        "speakerDesignation": "Senior UI/UX Designer, Adobe",
+        "speakerImage": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg"
+      }
+    ]
+  },
+  {
+    "eventName": "Digital Marketing Workshop",
+    "eventMode": ["Offline"],
+    "eventPosterUrl": "https://img.freepik.com/free-photo/notebook-with-words-digital-marketing_1134-436.jpg?t=st=1746350541~exp=1746354141~hmac=ada9920a0330b909fbc3654d02db80c73d248725ddbbe96de347280f62a06d0b&w=2000",
+    "startDate": "Sun 18-May-2025",
+    "endDate": "Sun 18-May-2025",
+    "hostName": "MarketPro Gurus",
+    "details": "Learn how to leverage social media, search engine optimization, email marketing, and analytics to grow your business or career in the digital space.",
+    "dressCode": "Business Casual",
+    "ageLimit": "18 and above",
+    "eventTags": "Marketing, SEO, Analytics",
+    "startTime": "09:00 AM",
+    "endTime": "02:00 PM",
+    "address": {
+      "place": "Hotel Orion Conference Hall",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "zipCode": 400001
+    },
+    "ticketPrice": 350,
+    "speaker": [
+      {
+        "speakerName": "Sandeep Kohli",
+        "speakerDesignation": "Digital Strategist, WPP",
+        "speakerImage": "https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg"
+      }
+    ]
+  },
+  {
+    "eventName": "React Conference",
+    "eventMode": ["Online"],
+    "eventPosterUrl": "https://img.freepik.com/free-vector/programmer-working-flat-style_23-2148198503.jpg",
+    "startDate": "Thu 22-May-2025",
+    "endDate": "Thu 22-May-2025",
+    "hostName": "Frontend Devs Community",
+    "details": "A one-day conference with React experts covering hooks, context API, performance optimization, and React Native. Suitable for beginner to intermediate developers.",
+    "dressCode": "Comfortable",
+    "ageLimit": "All Ages",
+    "eventTags": "React, Frontend, JavaScript",
+    "startTime": "10:00 AM",
+    "endTime": "05:00 PM",
+    "address": {
+      "place": "Online Webinar Platform",
+      "city": "Virtual",
+      "state": "Online",
+      "zipCode": 100002
+    },
+    "ticketPrice": 0,
+    "speaker": [
+      {
+        "speakerName": "Sara Fernandes",
+        "speakerDesignation": "React Core Contributor",
+        "speakerImage": "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg"
+      }
+    ]
+  },
+  {
+    "eventName": "Tech Conference",
+    "eventMode": ["Offline"],
+    "eventPosterUrl": "https://img.freepik.com/free-vector/technology-conference-background_23-2148656873.jpg",
+    "startDate": "Mon 26-May-2025",
+    "endDate": "Tue 27-May-2025",
+    "hostName": "InnovateTech India",
+    "details": "India's largest tech conference featuring tracks on AI, IoT, blockchain, cloud computing, and tech entrepreneurship. Networking and exhibition zones included.",
+    "dressCode": "Formal",
+    "ageLimit": "18+",
+    "eventTags": "Tech, AI, Blockchain, Conference",
+    "startTime": "09:30 AM",
+    "endTime": "06:30 PM",
+    "address": {
+      "place": "India Expo Centre",
+      "city": "Noida",
+      "state": "Uttar Pradesh",
+      "zipCode": 201301
+    },
+    "ticketPrice": 1000,
+    "speaker": [
+      {
+        "speakerName": "Dr. Neha Kapoor",
+        "speakerDesignation": "CTO, TechNova",
+        "speakerImage": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg"
+      }
+    ]
+  },
+  {
+    "eventName": "Evolving with AI",
+    "eventMode": ["Online", "Offline"],
+    "eventPosterUrl": "https://img.freepik.com/free-vector/ai-chip-futuristic-technology-background_1017-23869.jpg",
+    "startDate": "Sat 31-May-2025",
+    "endDate": "Sat 31-May-2025",
+    "hostName": "Future Vision Labs",
+    "details": "An event dedicated to how artificial intelligence is reshaping industries, featuring demos, research talks, and panel discussions. Join virtually or in person.",
+    "dressCode": "Smart",
+    "ageLimit": "15+",
+    "eventTags": "AI, Machine Learning, Innovation",
+    "startTime": "11:00 AM",
+    "endTime": "05:00 PM",
+    "address": {
+      "place": "Future Vision Campus",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "zipCode": 500081
+    },
+    "ticketPrice": 750,
+    "speaker": [
+      {
+        "speakerName": "Ravi Menon",
+        "speakerDesignation": "AI Researcher, Google Brain",
+        "speakerImage": "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg"
+      }
+    ]
+  }
+]
